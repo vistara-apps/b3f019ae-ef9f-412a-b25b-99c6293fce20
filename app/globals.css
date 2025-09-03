@@ -50,7 +50,7 @@
   }
 
   .anime-card {
-    @apply bg-surface/80 backdrop-blur-sm rounded-lg border border-white/10 shadow-card transition-all duration-250 hover:shadow-xl hover:scale-105 hover:border-primary/50;
+    @apply bg-surface/80 backdrop-blur-sm rounded-lg border border-white/10 shadow-card transition-all duration-300 hover:shadow-xl hover:scale-105 hover:border-primary/50;
   }
 
   .glass-effect {
