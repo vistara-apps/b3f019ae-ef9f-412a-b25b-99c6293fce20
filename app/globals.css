@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(210 20% 15%);
+  --accent: hsl(340 70% 50%);
+  --primary: hsl(240 80% 50%);
+  --surface: hsl(210 20% 20%);
+  --text-primary: hsl(0 0% 95%);
+  --text-secondary: hsl(0 0% 70%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-bg text-textPrimary font-sans antialiased;
+    background: radial-gradient(ellipse at top, hsl(240 20% 20%) 0%, hsl(210 20% 15%) 100%);
+    min-height: 100vh;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-surface/50;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/30 rounded-lg;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary/50;
+  }
+}
+
+@layer components {
+  .container {
+    @apply w-full px-4 sm:px-6 max-w-xl mx-auto;
+  }
+
+  .anime-card {
+    @apply bg-surface/80 backdrop-blur-sm rounded-lg border border-white/10 shadow-card transition-all duration-250 hover:shadow-xl hover:scale-105 hover:border-primary/50;
+  }
+
+  .glass-effect {
+    @apply bg-surface/60 backdrop-blur-md border border-white/10;
+  }
+
+  .button-primary {
+    @apply bg-primary hover:bg-primary/80 text-white rounded-md px-4 py-2 font-medium transition-colors duration-150;
+  }
+
+  .button-secondary {
+    @apply bg-surface/80 hover:bg-surface text-textPrimary rounded-md px-4 py-2 font-medium transition-colors duration-150 border border-white/10;
+  }
+
+  .input-field {
+    @apply bg-surface/50 border border-white/10 rounded-md px-3 py-2 text-textPrimary placeholder:text-textSecondary focus:outline-none focus:ring-2 focus:ring-primary/50;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent;
+  }
+}
+
+/* Floating animation for decorative elements */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-10px) rotate(1deg); }
+  66% { transform: translateY(5px) rotate(-1deg); }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+.float-animation:nth-child(2) {
+  animation-delay: -2s;
+}
+
+.float-animation:nth-child(3) {
+  animation-delay: -4s;
+}
