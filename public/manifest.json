@@ -1,0 +1,14 @@
+{
+  "name": "AnimeVerse Flow",
+  "description": "AnimeVerse Flow is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://b3f019ae-ef9f-412a-b25b-99c6293fce20.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "AnimeVerse Flow",
+      "description": "AnimeVerse Flow is a Base Mini App built with Zara.",
+      "url": "https://b3f019ae-ef9f-412a-b25b-99c6293fce20.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

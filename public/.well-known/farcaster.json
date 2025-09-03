@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "AnimeVerse Flow",
+    "subtitle": "Built with Zara",
+    "description": "AnimeVerse Flow is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://b3f019aeef9f412ab25b99c6293fce20-tz2t-lz5l45itg-vistara.vercel.app",
+    "splashImageUrl": "https://b3f019aeef9f412ab25b99c6293fce20-tz2t-lz5l45itg-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://b3f019aeef9f412ab25b99c6293fce20-tz2t-lz5l45itg-vistara.vercel.app/image.png",
+    "tagline": "AnimeVerse Flow",
+    "screenshotUrls": [
+      "https://b3f019aeef9f412ab25b99c6293fce20-tz2t-lz5l45itg-vistara.vercel.app/screenshot.png",
+      "https://b3f019aeef9f412ab25b99c6293fce20-tz2t-lz5l45itg-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://b3f019aeef9f412ab25b99c6293fce20-tz2t-lz5l45itg-vistara.vercel.app/api/webhook"
+  }
+}
